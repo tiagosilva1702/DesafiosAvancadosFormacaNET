@@ -1,0 +1,33 @@
+using System; 
+
+class minhaClasse {
+
+    static void Main(string[] args) { 
+
+      int notasValidas = 0;
+        double soma = 0.0;
+
+        while (notasValidas < 2)
+        {
+            string input = Console.ReadLine();
+            if (string.IsNullOrEmpty(input)) continue;
+
+            double nota = double.Parse(input);
+
+            if (nota < 0.0 || nota > 10.0)
+            {
+                Console.WriteLine("nota invalida");
+            }
+            else
+            {
+                soma += nota;
+                notasValidas++;
+            }
+        }
+
+        double media = soma / 2.0;
+        Console.WriteLine($"media = {media.ToString("F2")}");
+
+    }
+
+}
